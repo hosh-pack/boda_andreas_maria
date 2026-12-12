@@ -43,6 +43,15 @@ const translations = {
         title_confirmation: "¡Confirma tu asistencia!",
         desc_confirmation: "Porfi, avísanos si vienes rellenando nuestro formulario antes del 1 de abril de 2027.",
         btn_confirmation: "Rellenar Formulario de Confirmación",
+        tag_contact: "Dudas & Regalos",
+        title_contact: "¿Tienes preguntas o quieres hacernos un regalo?",
+        desc_contact: "Estamos aquí para resolver cualquier duda y agradecerte de corazón tu cariño.",
+        title_questions: "¿Alguna pregunta?",
+        desc_questions: "Si tienes cualquier duda sobre la boda, escríbenos o llámanos:",
+        title_gifts: "Regalo de Bodas",
+        desc_gifts: "Vuestra presencia es nuestro mejor regalo, pero si deseáis tener un detalle con nosotros, os dejamos nuestro número de cuenta:",
+        btn_copy: "Copiar",
+        copy_feedback: "¡IBAN copiado!",
         footer_rights: "¡Os esperamos con muchas ganas!"
     },
     en: {
@@ -73,7 +82,7 @@ const translations = {
         hotel3_stars: "3 Stars",
         hotel3_desc: "A charming boutique hotel in a 17th-century former bakery.",
         btn_hotel: "View Hotel / Book",
-        tag_itinerary: "Program",
+        tag_program: "Program",
         title_itinerary: "The Day's Plan",
         desc_itinerary: "The key moments we'll share together.",
         itin_ceremony_title: "Small Ceremony",
@@ -88,6 +97,15 @@ const translations = {
         title_confirmation: "Are you coming?",
         desc_confirmation: "Please let us know if you'll make it by filling out our online form before April 1, 2027.",
         btn_confirmation: "Fill RSVP Form",
+        tag_contact: "Questions & Gifts",
+        title_contact: "Have any questions or want to send a gift?",
+        desc_contact: "We're here to answer any questions and truly appreciate your love and support.",
+        title_questions: "Any Questions?",
+        desc_questions: "If you have any doubts about the wedding, feel free to call or email us:",
+        title_gifts: "Wedding Gift",
+        desc_gifts: "Your presence is our best gift, but if you'd like to contribute to our honeymoon, here is our IBAN:",
+        btn_copy: "Copy",
+        copy_feedback: "IBAN copied!",
         footer_rights: "Can't wait to celebrate with you!"
     },
     de: {
@@ -133,6 +151,15 @@ const translations = {
         title_confirmation: "Seid ihr dabei?",
         desc_confirmation: "Bitte gebt uns bis zum 1. April 2027 über unser Online-Formular Bescheid.",
         btn_confirmation: "Zusage-Formular ausfüllen",
+        tag_contact: "Fragen & Geschenke",
+        title_contact: "Habt ihr Fragen oder möchtet uns etwas schenken?",
+        desc_contact: "Wir sind für euch da, falls ihr Fragen habt, und danken euch von Herzen für eure lieben Wünsche.",
+        title_questions: "Fragen zur Hochzeit?",
+        desc_questions: "Falls ihr irgendwelche Fragen habt, ruft uns gerne an oder schreibt uns:",
+        title_gifts: "Hochzeitsgeschenk",
+        desc_gifts: "Eure Anwesenheit ist unser schönstes Geschenk. Falls ihr uns dennoch etwas schenken möchtet, findet ihr hier unsere IBAN:",
+        btn_copy: "Kopieren",
+        copy_feedback: "IBAN kopiert!",
         footer_rights: "Wir freuen uns auf euch!"
     }
 };
@@ -167,8 +194,7 @@ function setLanguage(lang) {
 
 // --- Countdown Timer Logic ---
 function updateCountdown() {
-    // Wedding Date: May 22, 2027, 16:30:00
-    const weddingDate = new Date('2027-05-22T16:30:00').getTime();
+    const weddingDate = new Date('2027-05-22T12:30:00').getTime();
     const now = new Date().getTime();
     const distance = weddingDate - now;
 
@@ -222,6 +248,22 @@ document.addEventListener('DOMContentLoaded', () => {
         mobileNav.querySelectorAll('a').forEach(link => {
             link.addEventListener('click', () => {
                 mobileNav.classList.remove('open');
+            });
+        });
+    }
+
+    // 4. Copy IBAN Button
+    const copyBtn = document.getElementById('copy-iban');
+    const ibanText = document.getElementById('iban-text');
+    const copyFeedback = document.getElementById('copy-feedback');
+
+    if (copyBtn && ibanText) {
+        copyBtn.addEventListener('click', () => {
+            navigator.clipboard.writeText(ibanText.textContent.trim()).then(() => {
+                copyFeedback.classList.add('show');
+                setTimeout(() => {
+                    copyFeedback.classList.remove('show');
+                }, 2000);
             });
         });
     }
