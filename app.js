@@ -252,13 +252,13 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     }
 
-    // 4. Copy IBAN Button
-    const copyBtn = document.getElementById('copy-iban');
+    // 4. Copy IBAN Action
+    const copyBox = document.getElementById('copy-iban');
     const ibanText = document.getElementById('iban-text');
     const copyFeedback = document.getElementById('copy-feedback');
 
-    if (copyBtn && ibanText) {
-        copyBtn.addEventListener('click', () => {
+    if (copyBox && ibanText) {
+        copyBox.addEventListener('click', () => {
             navigator.clipboard.writeText(ibanText.textContent.trim()).then(() => {
                 copyFeedback.classList.add('show');
                 setTimeout(() => {

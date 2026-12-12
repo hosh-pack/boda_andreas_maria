@@ -762,27 +762,29 @@ ul {
     text-decoration: underline;
 }
 
-.iban-box {
-    background-color: var(--c-white);
-    border: 1.5px dashed var(--c-light-green);
-    padding: 1rem 1.25rem;
-    border-radius: 12px;
-    display: flex;
+/* Simple IBAN Style */
+.iban-simple {
+    display: inline-flex;
     align-items: center;
-    justify-content: space-between;
-    flex-wrap: wrap;
     gap: 10px;
+    background-color: var(--c-white);
+    border: 1px solid rgba(175, 201, 164, 0.5);
+    padding: 0.75rem 1.25rem;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: var(--transition);
     margin-top: auto;
+    width: fit-content;
 }
 
-.iban-label {
-    font-size: 0.75rem;
-    font-weight: 700;
-    text-transform: uppercase;
-    background-color: var(--c-blue);
+.iban-simple:hover {
+    border-color: var(--c-dark-green);
+    background-color: rgba(175, 201, 164, 0.1);
+}
+
+.iban-simple i {
     color: var(--c-dark-green);
-    padding: 2px 8px;
-    border-radius: 4px;
+    font-size: 1rem;
 }
 
 .iban-number {
@@ -790,25 +792,6 @@ ul {
     font-size: 0.95rem;
     font-weight: 600;
     color: var(--c-text);
-}
-
-.btn-copy {
-    background-color: var(--c-dark-green);
-    color: var(--c-white);
-    border: none;
-    padding: 6px 12px;
-    border-radius: 6px;
-    font-size: 0.8rem;
-    font-weight: 500;
-    cursor: pointer;
-    transition: var(--transition);
-    display: flex;
-    align-items: center;
-    gap: 6px;
-}
-
-.btn-copy:hover {
-    background-color: #4f6344;
 }
 
 .copy-feedback {
@@ -823,6 +806,7 @@ ul {
 .copy-feedback.show {
     opacity: 1;
 }
+
 
 @media (min-width: 768px) {
     .contact-gifts-grid {
