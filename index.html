@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="es" data-lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Andreas & Maria | Boda 22.05.2027</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Header & Navigation Bar -->
+    <header class="header">
+        <div class="header-container">
+            <div class="logo">Andreas & Maria</div>
+            <div class="nav-right">
+                <nav class="desktop-nav">
+                    <a href="#countdown" data-i18n="nav_countdown">Cuenta atrás</a>
+                    <a href="#location" data-i18n="nav_location">Cómo llegar</a>
+                    <a href="#accommodation" data-i18n="nav_accommodation">Alojamiento</a>
+                    <a href="#itinerary" data-i18n="nav_itinerary">Itinerario</a>
+                    <a href="#confirmation" data-i18n="nav_confirmation">Confirmación</a>
+                </nav>
+                <div class="lang-selector">
+                    <button class="lang-btn active" data-lang-switch="es">ES</button>
+                    <button class="lang-btn" data-lang-switch="en">EN</button>
+                    <button class="lang-btn" data-lang-switch="de">DE</button>
+                </div>
+                <button class="mobile-menu-toggle" aria-label="Toggle Menu">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+        <!-- Mobile Dropdown Menu -->
+        <div class="mobile-nav">
+            <a href="#countdown" data-i18n="nav_countdown">Cuenta atrás</a>
+            <a href="#location" data-i18n="nav_location">Cómo llegar</a>
+            <a href="#accommodation" data-i18n="nav_accommodation">Alojamiento</a>
+            <a href="#itinerary" data-i18n="nav_itinerary">Itinerario</a>
+            <a href="#confirmation" data-i18n="nav_confirmation">Confirmación</a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <span class="hero-subtitle" data-i18n="hero_subtitle">Nos casamos</span>
+            <h1>Andreas & Maria</h1>
+            <div class="hero-date-badge">
+                <i class="fa-regular fa-calendar-days"></i> 22.05.2027
+            </div>
+            <a href="#countdown" class="scroll-down-btn" aria-label="Scroll down">
+                <i class="fa-solid fa-chevron-down"></i>
+            </a>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <main class="main-content">
+
+        <!-- Countdown Section -->
+        <section id="countdown" class="section countdown-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag" data-i18n="tag_countdown">¡Cuenta Atrás!</span>
+                    <h2 data-i18n="title_countdown">Esperando el Gran Día</h2>
+                    <p data-i18n="desc_countdown">Cada segundo nos acerca más a nuestro momento especial.</p>
+                </div>
+
+                <div class="countdown-grid">
+                    <div class="countdown-box">
+                        <span id="days" class="countdown-number">00</span>
+                        <span class="countdown-label" data-i18n="time_days">Días</span>
+                    </div>
+                    <div class="countdown-box">
+                        <span id="hours" class="countdown-number">00</span>
+                        <span class="countdown-label" data-i18n="time_hours">Horas</span>
+                    </div>
+                    <div class="countdown-box">
+                        <span id="minutes" class="countdown-number">00</span>
+                        <span class="countdown-label" data-i18n="time_minutes">Minutos</span>
+                    </div>
+                    <div class="countdown-box">
+                        <span id="seconds" class="countdown-number">00</span>
+                        <span class="countdown-label" data-i18n="time_seconds">Segundos</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Location / How to Arrive Section -->
+        <section id="location" class="section location-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag" data-i18n="tag_location">Ubicación</span>
+                    <h2 data-i18n="title_location">Cómo Llegar</h2>
+                    <p data-i18n="desc_location">Te esperamos en nuestra maravillosa finca para celebrar juntos.</p>
+                </div>
+
+                <div class="location-card">
+                    <div class="location-info">
+                        <div class="location-icon-wrapper">
+                            <i class="fa-solid fa-location-dot"></i>
+                        </div>
+                        <h3>Finca Toledo Real</h3>
+                        <p class="address-line">Ctra. De la Puebla de Montalbán s/n</p>
+                        <p class="address-line">45004 Toledo, España</p>
+                        
+                        <div class="location-actions">
+                            <a href="https://maps.google.com/?q=Ctra.+De+la+Puebla+de+Montalban+s/n+45004+Toledo+Spain" target="_blank" class="btn btn-primary">
+                                <i class="fa-solid fa-map-location-dot"></i> <span data-i18n="btn_maps">Abrir en Google Maps</span>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="location-image">
+                        <img src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=800&q=80" alt="Wedding Venue Toledo" loading="lazy">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Accommodation Section -->
+        <section id="accommodation" class="section accommodation-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag" data-i18n="tag_accommodation">Estancia</span>
+                    <h2 data-i18n="title_accommodation">Alojamientos Recomendados</h2>
+                    <p data-i18n="desc_accommodation">Hemos seleccionado estos hoteles cercanos para vuestra comodidad.</p>
+                </div>
+
+                <div class="hotels-grid">
+                    <!-- Hotel 1 -->
+                    <div class="hotel-card">
+                        <div class="hotel-img-wrapper">
+                            <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=600&q=80" alt="Hotel Alfonso VI" loading="lazy">
+                            <span class="hotel-badge" data-i18n="hotel1_stars">4 Estrellas</span>
+                        </div>
+                        <div class="hotel-body">
+                            <h3>Hotel Alfonso VI</h3>
+                            <p class="hotel-address"><i class="fa-solid fa-location-dot"></i> C. de los Descalzos, 2, 45002 Toledo</p>
+                            <p class="hotel-desc" data-i18n="hotel1_desc">Situado en el casco histórico de Toledo, con excelentes vistas y confort.</p>
+                            <a href="https://www.booking.com" target="_blank" class="btn btn-outline">
+                                <span data-i18n="btn_hotel">Ver Hotel / Reservar</span> <i class="fa-solid fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Hotel 2 -->
+                    <div class="hotel-card">
+                        <div class="hotel-img-wrapper">
+                            <img src="https://images.unsplash.com/photo-1582719508461-905c673771fd?auto=format&fit=crop&w=600&q=80" alt="Parador de Toledo" loading="lazy">
+                            <span class="hotel-badge" data-i18n="hotel2_stars">4 Estrellas</span>
+                        </div>
+                        <div class="hotel-body">
+                            <h3>Parador de Toledo</h3>
+                            <p class="hotel-address"><i class="fa-solid fa-location-dot"></i> Cerro del Emperador, s/n, 45002 Toledo</p>
+                            <p class="hotel-desc" data-i18n="hotel2_desc">Vistas panorámicas incomparables de toda la ciudad imperial y el Tajo.</p>
+                            <a href="https://www.booking.com" target="_blank" class="btn btn-outline">
+                                <span data-i18n="btn_hotel">Ver Hotel / Reservar</span> <i class="fa-solid fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Hotel 3 -->
+                    <div class="hotel-card">
+                        <div class="hotel-img-wrapper">
+                            <img src="https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&w=600&q=80" alt="Hotel Pintor El Greco" loading="lazy">
+                            <span class="hotel-badge" data-i18n="hotel3_stars">3 Estrellas</span>
+                        </div>
+                        <div class="hotel-body">
+                            <h3>Hotel Pintor El Greco</h3>
+                            <p class="hotel-address"><i class="fa-solid fa-location-dot"></i> C. de los Alamillos del Tránsito, 13, 45002 Toledo</p>
+                            <p class="hotel-desc" data-i18n="hotel3_desc">Encantador hotel boutique en una antigua tahona del siglo XVII.</p>
+                            <a href="https://www.booking.com" target="_blank" class="btn btn-outline">
+                                <span data-i18n="btn_hotel">Ver Hotel / Reservar</span> <i class="fa-solid fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Itinerary Section -->
+        <section id="itinerary" class="section itinerary-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag" data-i18n="tag_itinerary">Programa</span>
+                    <h2 data-i18n="title_itinerary">Itinerario del Día</h2>
+                    <p data-i18n="desc_itinerary">Los momentos clave que compartiremos juntos.</p>
+                </div>
+
+                <div class="timeline">
+                    <!-- Item 1 -->
+                    <div class="timeline-item">
+                        <div class="timeline-dot"><i class="fa-solid fa-ring"></i></div>
+                        <div class="timeline-content">
+                            <span class="timeline-time">16:30 h</span>
+                            <h3 data-i18n="itin_ceremony_title">Pequeña Ceremonia</h3>
+                            <p data-i18n="itin_ceremony_desc">El "Sí, quiero" rodeados de nuestros seres queridos en los jardines principales.</p>
+                        </div>
+                    </div>
+
+                    <!-- Item 2 -->
+                    <div class="timeline-item">
+                        <div class="timeline-dot"><i class="fa-solid fa-glass-cheers"></i></div>
+                        <div class="timeline-content">
+                            <span class="timeline-time">18:00 h</span>
+                            <h3 data-i18n="itin_coctel_title">Cóctel</h3>
+                            <p data-i18n="itin_coctel_desc">Disfrutaremos de aperitivos, brindis y música ambiental al atardecer.</p>
+                        </div>
+                    </div>
+
+                    <!-- Item 3 -->
+                    <div class="timeline-item">
+                        <div class="timeline-dot"><i class="fa-solid fa-utensils"></i></div>
+                        <div class="timeline-content">
+                            <span class="timeline-time">20:00 h</span>
+                            <h3 data-i18n="itin_banquet_title">Banquete</h3>
+                            <p data-i18n="itin_banquet_desc">Cena nupcial en el salón principal con menú especial y sorpresas.</p>
+                        </div>
+                    </div>
+
+                    <!-- Item 4 -->
+                    <div class="timeline-item">
+                        <div class="timeline-dot"><i class="fa-solid fa-music"></i></div>
+                        <div class="timeline-content">
+                            <span class="timeline-time">22:30 h</span>
+                            <h3 data-i18n="itin_dance_title">Baile y Música</h3>
+                            <p data-i18n="itin_dance_desc">Apertura de baile y barra libre para celebrar bailando hasta el amanecer.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Confirmation Section -->
+        <section id="confirmation" class="section confirmation-section">
+            <div class="container">
+                <div class="confirmation-card">
+                    <span class="section-tag" data-i18n="tag_confirmation">RSVP</span>
+                    <h2 data-i18n="title_confirmation">Confirmación de Asistencia</h2>
+                    <p data-i18n="desc_confirmation">Por favor, confirma tu asistencia rellenando nuestro formulario online antes del 1 de abril de 2027.</p>
+                    
+                    <div class="confirmation-action">
+                        <a href="https://forms.google.com" target="_blank" class="btn btn-primary btn-large">
+                            <i class="fa-solid fa-file-lines"></i> <span data-i18n="btn_confirmation">Rellenar Formulario de Confirmación</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <h3>Andreas & Maria</h3>
+                <p>22.05.2027 • Toledo, España</p>
+                <div class="footer-divider"></div>
+                <p class="copyright">&copy; 2027 Andreas & Maria. <span data-i18n="footer_rights">Todos los derechos reservados.</span></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="app.js"></script>
+</body>
+</html>
