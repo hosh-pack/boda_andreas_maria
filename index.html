@@ -21,11 +21,12 @@
             <div class="logo">Andreas & Maria</div>
             <div class="nav-right">
                 <nav class="desktop-nav">
-                    <a href="#countdown" data-i18n="nav_countdown">Cuenta atrás</a>
                     <a href="#location" data-i18n="nav_location">Cómo llegar</a>
                     <a href="#accommodation" data-i18n="nav_accommodation">Dónde dormir</a>
                     <a href="#itinerary" data-i18n="nav_itinerary">Itinerario</a>
                     <a href="#confirmation" data-i18n="nav_confirmation">¡Confirma!</a>
+                    <a href="#questions" data-i18n="nav_questions_link">Preguntas</a>
+                    <a href="#gifts" data-i18n="nav_gifts_link">Regalos</a>
                 </nav>
                 <div class="lang-selector">
                     <button class="lang-btn active" data-lang-switch="es">ES</button>
@@ -39,11 +40,12 @@
         </div>
         <!-- Mobile Dropdown Menu -->
         <div class="mobile-nav">
-            <a href="#countdown" data-i18n="nav_countdown">Cuenta atrás</a>
             <a href="#location" data-i18n="nav_location">Cómo llegar</a>
             <a href="#accommodation" data-i18n="nav_accommodation">Alojamiento</a>
             <a href="#itinerary" data-i18n="nav_itinerary">Itinerario</a>
             <a href="#confirmation" data-i18n="nav_confirmation">Confirmación</a>
+            <a href="#questions" data-i18n="nav_questions_link">Preguntas</a>
+            <a href="#gifts" data-i18n="nav_gifts_link">Regalos</a>
         </div>
     </header>
 
@@ -56,7 +58,7 @@
             <div class="hero-date-badge">
                 <i class="fa-regular fa-calendar-days"></i> 22.05.2027
             </div>
-            <a href="#countdown" class="scroll-down-btn" aria-label="Scroll down">
+            <a href="#location" class="scroll-down-btn" aria-label="Scroll down">
                 <i class="fa-solid fa-chevron-down"></i>
             </a>
         </div>
@@ -71,7 +73,7 @@
                     <h2 data-i18n="title_location">Cómo Llegar</h2>
                 </div>
 
-                <div class="location-card">
+                <div class="uniform-card location-card">
                     <div class="location-info">
                         <div class="location-icon-wrapper">
                             <i class="fa-solid fa-location-dot"></i>
@@ -100,9 +102,9 @@
                     <h2 data-i18n="title_accommodation">Alojamientos Recomendados</h2>
                 </div>
 
-                <div class="hotels-grid">
+                <div class="uniform-card-container">
                     <!-- Hotel 1 -->
-                    <div class="hotel-card">
+                    <div class="uniform-card hotel-card">
                         <div class="hotel-img-wrapper">
                             <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=600&q=80" alt="Hotel Alfonso VI" loading="lazy">
                             <span class="hotel-badge" data-i18n="hotel1_stars">4 Estrellas</span>
@@ -174,7 +176,7 @@
         <!-- Confirmation Section -->
         <section id="confirmation" class="section confirmation-section">
             <div class="container">
-                <div class="confirmation-card">
+                <div class="uniform-card confirmation-card">
                     <h2 data-i18n="title_confirmation">Confirmación de Asistencia</h2>
                     <p data-i18n="desc_confirmation">Por favor, confirma tu asistencia rellenando nuestro formulario online antes del 1 de abril de 2027.</p>
 
@@ -187,19 +189,14 @@
             </div>
         </section>
 
+        <!-- Questions Section -->
+        <section id="questions" class="section questions-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 data-i18n="title_questions_sec">¿Tienes preguntas?</h2>
+                </div>
 
-
-    </main>
-    <!-- Questions & Gifts Section -->
-    <section id="contact-gifts" class="section contact-gifts-section">
-        <div class="container">
-            <div class="section-header">
-                <h2 data-i18n="title_contact">¿Tienes preguntas o quieres hacernos un regalo?</h2>
-            </div>
-
-            <div class="contact-gifts-grid">
-                <!-- Questions Card -->
-                <div class="info-card">
+                <div class="uniform-card info-card">
                     <div class="info-icon-wrapper">
                         <i class="fa-solid fa-circle-question"></i>
                     </div>
@@ -217,9 +214,17 @@
                         </li>
                     </ul>
                 </div>
+            </div>
+        </section>
 
-                <!-- Gifts / IBAN Card -->
-                <div class="info-card">
+        <!-- Gifts Section -->
+        <section id="gifts" class="section gifts-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 data-i18n="title_gifts_sec">Regalos</h2>
+                </div>
+
+                <div class="uniform-card info-card">
                     <div class="info-icon-wrapper">
                         <i class="fa-solid fa-gift"></i>
                     </div>
@@ -232,10 +237,11 @@
                     </div>
                     <span id="copy-feedback" class="copy-feedback" data-i18n="copy_feedback">¡IBAN copiado!</span>
                 </div>
-
             </div>
-        </div>
-    </section>
+        </section>
+
+    </main>
+
     <!-- Footer -->
     <footer class="footer">
         <div class="container">

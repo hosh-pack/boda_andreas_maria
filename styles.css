@@ -58,6 +58,18 @@ ul {
     list-style: none;
 }
 
+/* Uniform Card Width (matching Itinerary/Timeline max-width of 700px) */
+.uniform-card {
+    max-width: 700px;
+    margin: 0 auto;
+    width: 100%;
+}
+
+.uniform-card-container {
+    max-width: 700px;
+    margin: 0 auto;
+}
+
 .container {
     width: 100%;
     max-width: 1100px;
@@ -349,7 +361,6 @@ ul {
 
 .btn-primary:hover {
     background-color: #4f6344;
-    transform: translateY(-2px);
 }
 
 .btn-outline {
@@ -504,9 +515,6 @@ ul {
     transition: var(--transition);
 }
 
-.hotel-card:hover {
-    transform: translateY(-5px);
-}
 
 .hotel-img-wrapper {
     position: relative;
