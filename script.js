@@ -1,0 +1,127 @@
+const T = {
+  es: {
+    n1: "Cómo llegar",
+    n2: "Alojamiento",
+    n3: "Itinerario",
+    n4: "Tips",
+    n5: "Preboda",
+    n6: "Confirmación",
+    n7: "Desde Madrid con amor",
+    n8: "Lista de boda",
+    kick: "¡Nos casamos!",
+    day: "DÍA",
+    month: "MAYO",
+    intro: "La ceremonia y la celebración tendrán lugar en el Palacete de Fina, un edificio de mediados del siglo XX situado en el Cigarral del Ángel, en Toledo.",
+    map: "Ver en Google Maps",
+    photo: "foto",
+    car: "En coche: 40 minutos desde Madrid por la A-42, con aparcamiento en la finca.",
+    train: "En tren: AVE Madrid–Toledo (30 min) y autobús desde la estación.",
+    air: "En avión: aeropuerto de Madrid-Barajas, a 1 hora en coche.",
+    stay: "Os recomendamos estos alojamientos cercanos. Reservad con tiempo.",
+    s1: "Llegada de invitados",
+    s2: "Ceremonia",
+    s3: "Aperitivo en el jardín",
+    s4: "Cena",
+    s5: "Baile y fiesta",
+    t1: "El evento es al aire libre: calzado cómodo y algo de abrigo para la noche.",
+    t2: "Vestimenta elegante. Los colores claros son bienvenidos.",
+    t3: "Habrá autobús de vuelta a Toledo a la 01:00 y a las 03:00.",
+    pre: "El viernes 21 de mayo nos vemos a las 20:00 para unas tapas y algo de beber. ¡Estáis todos invitados!",
+    rsvp: "Por favor, confirma tu asistencia antes del 1 de abril de 2027.",
+    rsvpb: "Confirmar asistencia",
+    contact: "Si tenéis cualquier duda, contactad con nosotros:",
+    love: "Aquí os dejamos nuestros planes favoritos de la ciudad.",
+    loveb: "Nuestros planes",
+    gift: "Venid, comed, bebed y pasadlo bien: es lo único importante. Si queréis hacernos un regalo, lo usaremos en nuestra luna de miel.",
+    thanks: "¡Gracias por estar siempre con nosotros!"
+  },
+  en: {
+    n1: "Getting there",
+    n2: "Stay",
+    n3: "Itinerary",
+    n4: "Tips",
+    n5: "Pre-wedding",
+    n6: "RSVP",
+    n7: "From Madrid with love",
+    n8: "Gift list",
+    kick: "We're getting married",
+    day: "DAY",
+    month: "MAY",
+    intro: "The ceremony and celebration will take place at Palacete de Fina, a mid-20th-century building located at Cigarral del Ángel, in Toledo.",
+    map: "View on Google Maps",
+    photo: "photo",
+    car: "By car: 40 minutes from Madrid on the A-42, with parking at the venue.",
+    train: "By train: high-speed AVE from Madrid to Toledo (30 min), then a bus from the station.",
+    air: "By air: Madrid-Barajas airport, 1 hour away by car.",
+    stay: "We recommend these places to stay nearby. Please book early.",
+    s1: "Guests arrive",
+    s2: "Ceremony",
+    s3: "Drinks in the garden",
+    s4: "Dinner",
+    s5: "Dancing and party",
+    t1: "The event is outdoors: wear comfortable shoes and bring something warm for the evening.",
+    t2: "Dress code is elegant. Light colours are welcome.",
+    t3: "A shuttle back to Toledo will leave at 01:00 and 03:00.",
+    pre: "On Friday 21 May we'll meet at 8 pm for tapas and drinks. Everyone is invited!",
+    rsvp: "Please confirm your attendance by 1 April 2027.",
+    rsvpb: "Confirm attendance",
+    contact: "If you have any questions, get in touch:",
+    love: "Here are our favourite things to do in the city.",
+    loveb: "Our favourite spots",
+    gift: "Come, eat, drink and have fun: that's all that matters. If you'd like to give us a gift, we'll put it towards our honeymoon.",
+    thanks: "Thank you for always being by our side!"
+  },
+  de: {
+    n1: "Anreise",
+    n2: "Unterkunft",
+    n3: "Ablauf",
+    n4: "Tipps",
+    n5: "Vorabend",
+    n6: "Zusage",
+    n7: "Aus Madrid mit Liebe",
+    n8: "Hochzeitsliste",
+    kick: "Wir heiraten",
+    day: "TAG",
+    month: "MAI",
+    intro: "Die Trauung und die Feier finden im Palacete de Fina statt, einem Gebäude aus der Mitte des 20. Jahrhunderts, das sich im Cigarral del Ángel in Toledo befindet.",
+    map: "In Google Maps ansehen",
+    photo: "Foto",
+    car: "Mit dem Auto: 40 Minuten von Madrid über die A-42, Parkplätze gibt es vor Ort.",
+    train: "Mit dem Zug: AVE von Madrid nach Toledo (30 Min.), danach Bus vom Bahnhof.",
+    air: "Mit dem Flugzeug: Flughafen Madrid-Barajas, 1 Stunde Autofahrt entfernt.",
+    stay: "Wir empfehlen diese Unterkünfte in der Nähe. Bitte frühzeitig buchen.",
+    s1: "Ankunft der Gäste",
+    s2: "Trauung",
+    s3: "Aperitif im Garten",
+    s4: "Abendessen",
+    s5: "Tanz und Feier",
+    t1: "Die Feier findet im Freien statt: bequeme Schuhe und etwas Warmes für den Abend mitbringen.",
+    t2: "Dresscode: elegant, helle Farben sind willkommen.",
+    t3: "Ein Shuttle zurück nach Toledo fährt um 01:00 und 03:00 Uhr.",
+    pre: "Am Freitag, 21. Mai, treffen wir uns um 20 Uhr auf Tapas und Getränke. Ihr seid alle eingeladen!",
+    rsvp: "Bitte sagt bis zum 1. April 2027 zu oder ab.",
+    rsvpb: "Zusagen",
+    contact: "Bei Fragen meldet euch gern bei uns:",
+    love: "Hier sind unsere liebsten Tipps für die Stadt.",
+    loveb: "Unsere Lieblingsorte",
+    gift: "Kommt, esst, trinkt und feiert mit uns: Das ist das Wichtigste. Wenn ihr uns etwas schenken möchtet, nutzen wir es für unsere Hochzeitsreise.",
+    thanks: "Danke, dass ihr immer an unserer Seite seid!"
+  }
+};
+
+function setLang(l) {
+  document.documentElement.lang = l;
+  document.querySelectorAll("[data-t]").forEach(e => e.textContent = T[l][e.dataset.t]);
+  document.querySelectorAll(".lang button").forEach(b => b.classList.toggle("on", b.dataset.l === l));
+  try { localStorage.setItem("lang", l) } catch (e) {}
+}
+
+document.querySelectorAll(".lang button").forEach(b => b.onclick = () => setLang(b.dataset.l));
+
+let l = "";
+try { l = localStorage.getItem("lang") || "" } catch (e) {}
+if (!T[l]) {
+  const n = (navigator.language || "es").slice(0, 2);
+  l = T[n] ? n : "es"
+}
+setLang(l);
