@@ -649,15 +649,13 @@ ul {
     color: var(--c-text-muted);
 }
 
-/* Confirmation Section */
+/* Confirmation & Contact Card */
 .confirmation-card {
     background: linear-gradient(135deg, rgba(175, 195, 217, 0.2), rgba(175, 201, 164, 0.2));
     border: 1px solid rgba(175, 201, 164, 0.5);
     border-radius: 20px;
     padding: 3rem 1.5rem;
     text-align: center;
-    max-width: 700px;
-    margin: 0 auto;
     box-shadow: 0 10px 30px var(--c-shadow);
 }
 
@@ -671,6 +669,57 @@ ul {
     font-size: 1.05rem;
     max-width: 500px;
     margin: 0 auto 2rem auto;
+}
+
+.confirmation-contact {
+    margin-top: 2.5rem;
+    padding-top: 2rem;
+    border-top: 1px dashed rgba(97, 122, 85, 0.3);
+    text-align: left;
+}
+
+.confirmation-contact h4 {
+    font-size: 1.25rem;
+    margin-bottom: 0.5rem;
+    text-align: center;
+}
+
+.confirmation-contact p {
+    font-size: 0.9rem;
+    margin-bottom: 1rem;
+    text-align: center;
+}
+
+.contact-list-inline {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    align-items: center;
+    justify-content: center;
+}
+
+@media (min-width: 600px) {
+    .contact-list-inline {
+        flex-direction: row;
+        gap: 2rem;
+    }
+}
+
+.contact-list-inline li {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 0.95rem;
+    font-weight: 500;
+}
+
+.contact-list-inline li i {
+    color: var(--c-dark-green);
+}
+
+.contact-list-inline a:hover {
+    color: var(--c-dark-green);
+    text-decoration: underline;
 }
 
 /* Footer */
