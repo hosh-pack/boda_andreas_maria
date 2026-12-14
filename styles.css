@@ -1,3 +1,10 @@
+@font-face {
+    font-family: 'Gistesy';
+    src: url('./Gistesy.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
 /* Color Palette Variables */
 :root {
     --c-blue: #AFC3D9;
