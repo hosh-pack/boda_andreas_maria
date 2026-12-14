@@ -14,30 +14,7 @@
   padding-bottom:env(safe-area-inset-bottom,0px);
   --grain:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/><feColorMatrix values='0 0 0 0 .3 0 0 0 0 .4 0 0 0 0 .5 0 0 0 .1 0'/></filter><rect width='160' height='160' filter='url(%23n)'/></svg>")
 }
-@media (prefers-color-scheme:dark){
-  :root:not([data-theme="light"]){
-    --bg:#161d25;
-    --fg:#e8edf2;
-    --mute:#9fb0c0;
-    --accent:#9bbbd9;
-    --soft:#4d6f8f;
-    --tint:#1f2a36;
-    --deep:#2a4560;
-    --ondeep:#f0f4f8;
-    color-scheme:dark
-  }
-}
-:root[data-theme="dark"]{
-  --bg:#161d25;
-  --fg:#e8edf2;
-  --mute:#9fb0c0;
-  --accent:#9bbbd9;
-  --soft:#4d6f8f;
-  --tint:#1f2a36;
-  --deep:#2a4560;
-  --ondeep:#f0f4f8;
-  color-scheme:dark
-}
+
 html{
   scroll-behavior:smooth;
   scroll-padding-top:60px
