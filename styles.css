@@ -231,6 +231,7 @@ a.btn:hover{
 .row{
   display:grid;
   grid-template-columns:80px 1fr;
+  align-items: center;
   gap:16px;
   text-align:left;
   padding:12px 0;
