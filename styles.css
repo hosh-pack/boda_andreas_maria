@@ -273,7 +273,50 @@ footer{
   font-style:italic;
   font-size:24px
 }
-footer svg{
-  display:block;
-  margin:0 auto 6px
+.menu-toggle {
+  display: none;
+  background: none;
+  border: 0;
+  color: var(--mute);
+  cursor: pointer;
+  padding: 4px;
+  margin-left: -4px;
+}
+.menu-toggle svg {
+  display: block;
+}
+
+@media (max-width: 768px) {
+  .menu-toggle {
+    display: block;
+  }
+  .lang {
+    margin-left: auto;
+  }
+  nav .links {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    flex-direction: column;
+    background-color: var(--bg);
+    background-image: var(--grain);
+    padding: 24px;
+    gap: 20px;
+    border-bottom: 1px solid var(--soft);
+    box-shadow: 0 10px 10px -10px rgba(0,0,0,0.1);
+    overflow-x: visible;
+    white-space: normal;
+  }
+  nav .links a {
+    display: block;
+    font-size: 16px;
+    padding: 4px 0;
+  }
+  nav .links.open {
+    display: flex;
+  }
+  .menu-toggle.open .m { display: none; }
+  .menu-toggle.open .x { display: block !important; }
 }

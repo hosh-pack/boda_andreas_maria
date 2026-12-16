@@ -44,7 +44,7 @@ const T = {
     n6: "RSVP",
     n7: "From Madrid with love",
     n8: "Gift list",
-    kick: "We're getting married",
+    kick: "We're getting married!",
     day: "DAY",
     month: "MAY",
     intro: "The ceremony and celebration will take place at Palacete de Fina, a mid-20th-century building located at Cigarral del Ángel, in Toledo.",
@@ -80,7 +80,7 @@ const T = {
     n6: "Zusage",
     n7: "Aus Madrid mit Liebe",
     n8: "Hochzeitsliste",
-    kick: "Wir heiraten",
+    kick: "Wir heiraten!",
     day: "TAG",
     month: "MAI",
     intro: "Die Trauung und die Feier finden im Palacete de Fina statt, einem Gebäude aus der Mitte des 20. Jahrhunderts, das sich im Cigarral del Ángel in Toledo befindet.",
@@ -125,3 +125,27 @@ if (!T[l]) {
   l = T[n] ? n : "es"
 }
 setLang(l);
+
+const menuToggle = document.querySelector('.menu-toggle');
+const navLinks = document.querySelector('.links');
+
+if (menuToggle && navLinks) {
+  menuToggle.onclick = () => {
+    const open = navLinks.classList.toggle('open');
+    menuToggle.classList.toggle('open', open);
+  };
+
+  navLinks.querySelectorAll('a').forEach(a => {
+    a.onclick = () => {
+      navLinks.classList.remove('open');
+      menuToggle.classList.remove('open');
+    };
+  });
+
+  document.addEventListener('click', (e) => {
+    if (!navLinks.contains(e.target) && !menuToggle.contains(e.target) && navLinks.classList.contains('open')) {
+      navLinks.classList.remove('open');
+      menuToggle.classList.remove('open');
+    }
+  });
+}
