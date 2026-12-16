@@ -130,6 +130,12 @@ section{
   padding:72px max(24px,calc((100% - 640px)/2));
   text-align:center
 }
+
+section#itinerario {
+    width: 400px;
+    margin: 0px auto;
+}
+
 .alt{
   background-color:var(--tint)
 }
@@ -243,6 +249,43 @@ a.btn:hover{
   font-size:22px;
   font-weight:500;
   color:var(--accent)
+}
+.hotels{
+  display:flex;
+  flex-direction:column;
+  max-width:440px;
+  margin:8px auto 0
+}
+.hotel{
+  padding:20px 0;
+  border-bottom:1px solid var(--soft)
+}
+.hotel:first-child{
+  border-top:1px solid var(--soft)
+}
+.hotel b{
+  display:block;
+  font-family:"Cormorant Garamond",Georgia,serif;
+  font-size:24px;
+  font-weight:500;
+  color:var(--accent)
+}
+.hotel .phone{
+  display:block;
+  color:var(--fg);
+  text-decoration:none;
+  font-size:15px;
+  letter-spacing:.06em;
+  margin-top:4px
+}
+.hotel .phone:hover{
+  color:var(--accent)
+}
+.hotel .how{
+  display:block;
+  color:var(--mute);
+  font-size:14px;
+  margin-top:4px
 }
 .car{
   display:flex;
